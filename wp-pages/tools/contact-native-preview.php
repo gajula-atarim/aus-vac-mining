@@ -5,8 +5,8 @@
  * appends the scoped CSS (.av-native.av-page--contact) to the site-fixes file.
  * The live Contact page (78) is NOT touched. Files sha1-checked; backups first.
  */
-$base  = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/dca5464097e8f30ce3aa4f9228b4296faf12f3b9/wp-pages/contact-native/';
-$want  = array( 'data.json' => 'c30718fa9951eccd23d46fee3c6494bb89824132', 'contact-native.css' => 'f8ae6c41695f5b4920f1e073ea4fb0b9fd148c97' );
+$base  = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/babb5d4df107a8a4478144faa3d471259194583b/wp-pages/contact-native/';
+$want  = array( 'data.json' => '433591aaa54b8731646494cef77e4f36afe3d952', 'contact-native.css' => '6121fa4f9cbb660ccf286e73ee15b275be6ddcba' );
 $got   = array();
 foreach ( $want as $f => $sh ) {
 	$r = wp_remote_get( $base . $f, array( 'timeout' => 60 ) );
