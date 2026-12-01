@@ -6,7 +6,7 @@ sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
 UP = 'https://ausvac-mining.wsdfy.com/wp-content/uploads/'
 SL = UP + 'ausvac-slides/'
-EXPO = UP + 'ausvac-client/kris-biegaj-kalgoorlie-expo-2003-large.jpg'
+EXPO = UP + 'ausvac-client/kris-biegaj-kalgoorlie-expo-2003-enhanced.jpg'
 PPTX = UP + 'ausvac-docs/ausvac-mine-floor-material-recovery-presentation.pptx'
 TITLES = {3: 'Suction hose, UG nickel mine, Kambalda 2007', 4: 'UG nickel mine, Kambalda area, 2007', 5: 'Introduction',
           6: 'Mine floor vacuuming technology', 7: 'Mining project stages', 8: 'Mining – what is being missed',
