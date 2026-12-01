@@ -33,7 +33,7 @@ hero = con('ct-hero', [
         h('Let’s recover what’s left on your mine floor', 'ct-h1', 'h1'),
         txt('<p>18A Cambey Way, Brentwood, Western Australia 6153, Perth</p>', 'ct-lead'),
         con('ct-hero-btns', [
-            btn('+61 (0) 409 883 020', 'tel:+61409883020', 'ct-btn-call', ('fas fa-phone-alt', 'fa-solid')),
+            btn('+61 (0) 409 883 020', 'tel:+61409883020', 'ct-btn-call'),
             btn('SEND A MESSAGE ↓', '#form', 'ct-btn-ghost'),
         ]),
     ]),
