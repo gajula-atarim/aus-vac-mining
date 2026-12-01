@@ -1,0 +1,48 @@
+{
+ "posts": {
+  "76": [
+   {
+    "el": "33621ec",
+    "key": "html",
+    "old": "<a href=\"https://ausvac-mining.wsdfy.com/wp-content/uploads/ausvac-docs/ausvac-mine-floor-material-recovery-presentation-15-10-2026.pdf\" class=\"av-sv-x9\" target=\"_blank\" rel=\"noopener\"",
+    "new": "<a href=\"https://ausvac-mining.wsdfy.com/wp-content/uploads/ausvac-docs/ausvac-mine-floor-material-recovery-presentation.pptx\" class=\"av-sv-x9\" download",
+    "n": 1
+   },
+   {
+    "el": "33621ec",
+    "key": "html",
+    "old": ">FEATURED · PRESENTATION</span>",
+    "new": ">FEATURED · POWERPOINT PRESENTATION</span>",
+    "n": 1
+   },
+   {
+    "el": "33621ec",
+    "key": "html",
+    "old": "Presentation by Kris Biegaj FAusIMM &amp; Prof. Simon C Dominy · updated 15 10 2026</span>",
+    "new": "Presentation by Kris Biegaj FAusIMM &amp; Prof. Simon C Dominy · Au &amp; Ni prices 13 08 2026</span><span style=\"font-size: 12px; line-height: 1.6; color: rgba(255, 255, 255, 0.6);\">PowerPoint (.pptx) · 9.9 MB · includes the Excel calculations</span>",
+    "n": 1
+   },
+   {
+    "el": "33621ec",
+    "key": "html",
+    "old": "DOWNLOAD <span style=\"width: 40px;",
+    "new": "DOWNLOAD POWERPOINT <span style=\"width: 40px;",
+    "n": 1
+   },
+   {
+    "el": "e62812f",
+    "key": "html",
+    "old": "<a href=\"https://ausvac-mining.wsdfy.com/wp-content/uploads/ausvac-docs/ausvac-mine-floor-material-recovery-presentation-15-10-2026.pdf\" target=\"_blank\" rel=\"noopener\" style=",
+    "new": "<a href=\"https://ausvac-mining.wsdfy.com/wp-content/uploads/ausvac-docs/ausvac-mine-floor-material-recovery-presentation.pptx\" download style=",
+    "n": 1
+   },
+   {
+    "el": "e62812f",
+    "key": "html",
+    "old": "PRESENTATION (PDF) ↗</a>",
+    "new": "PRESENTATION (PPTX) ↓</a>",
+    "n": 1
+   }
+  ]
+ }
+}
