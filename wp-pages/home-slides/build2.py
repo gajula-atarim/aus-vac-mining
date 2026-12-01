@@ -74,11 +74,12 @@ CSS = '''
 .avs-lb-nav button{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.6);background:transparent;color:#fff;font-size:18px;cursor:pointer;padding:0}
 @media (max-width:1023px){
  .avh{grid-template-columns:1fr;min-height:0}
- .avh-ph{order:-1;height:min(78vw,440px)}
- .avh-ph img{object-position:38% 70%}
- .avh-ph:after{background:linear-gradient(180deg,rgba(20,26,23,.75) 0%,rgba(20,26,23,0) 35%,rgba(20,26,23,0) 70%,rgba(30,38,34,.6) 100%)}
- .avh-copy{margin:0;padding:34px clamp(20px,4vw,40px) 96px;background:#1E2622}
- .avh-cap{left:16px;right:auto;bottom:auto;top:calc(min(78vw,440px) - 64px);max-width:calc(100% - 32px);padding:8px 12px;font-size:11px}
+ .avh{padding-top:84px}
+ .avh-ph{order:-1;height:min(96vw,560px)}
+ .avh-ph img{object-position:40% 58%}
+ .avh-ph:after{background:linear-gradient(180deg,rgba(30,38,34,.35) 0%,rgba(30,38,34,0) 18%,rgba(30,38,34,0) 82%,rgba(30,38,34,.55) 100%)}
+ .avh-cap{order:0;position:relative;right:auto;bottom:auto;top:auto;left:auto;margin:14px clamp(20px,4vw,40px) 0;max-width:none;padding:0 0 0 12px;background:none;border:0;border-left:2px solid #FEC306;-webkit-backdrop-filter:none;backdrop-filter:none;font-size:12px;color:rgba(255,255,255,.8)}
+ .avh-copy{order:1;margin:0;padding:28px clamp(20px,4vw,40px) 96px;background:#1E2622}
 }
 @media (max-width:767px){
  .avs-hint{display:none}
