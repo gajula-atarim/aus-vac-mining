@@ -124,7 +124,7 @@ HTML = ('<style>' + ' '.join(CSS.split()) + '</style>'
   + WAVE + '</section>'
   '<section class="avp" id="av-presentation" aria-label="The presentation"><div class="avp-in">'
   '<div class="avp-hd"><div><div class="avp-eb">PRESENTATION BY KRIS BIEGAJ FAusIMM</div><h2 class="avp-h2">Why Mine Floor Material Recovery Matters</h2></div>' +
-  '<a class="avp-dl" href="' + PPTX + '" download>&darr; <span>DOWNLOAD POWERPOINT</span></a></div>'
+  '</div>'
   '<div class="avs-stage" tabindex="0" aria-label="Presentation slides. Use the arrow keys to move, Enter to enlarge.">' + ''.join(frames) +
   '<button type="button" class="avs-zoom" aria-label="Enlarge slide" tabindex="-1">&#10530;</button></div>'
   '<div class="avs-bar"><span class="avs-cnt"><b>01</b> / %d</span><span class="avs-hint">Swipe, use the arrows or tap a slide below · tap the slide to enlarge</span>' % N +
