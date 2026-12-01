@@ -123,8 +123,8 @@ HTML = ('<style>' + ' '.join(CSS.split()) + '</style>'
   '<div class="avh-cap"><b>KALGOORLIE MINING EXPO · 23 10 2003</b>Krzysztof (Kris) Biegaj with the Ausvac Mining PL Mobile Supersucker, Western Australia</div>'
   + WAVE + '</section>'
   '<section class="avp" id="av-presentation" aria-label="The presentation"><div class="avp-in">'
-  '<div class="avp-hd"><div><div class="avp-eb">THE PRESENTATION · %d SLIDES</div><h2 class="avp-h2">The presentation – slide by slide</h2></div>' % N +
-  '<a class="avp-dl" href="' + PPTX + '" download>&darr; <span>DOWNLOAD POWERPOINT<small>.pptx · 9.9 MB · Au &amp; Ni prices 13 08 2026 · includes the Excel calculations</small></span></a></div>'
+  '<div class="avp-hd"><div><div class="avp-eb">PRESENTATION BY KRIS BIEGAJ FAusIMM</div><h2 class="avp-h2">Why Mine Floor Material Recovery Matters</h2></div>' +
+  '<a class="avp-dl" href="' + PPTX + '" download>&darr; <span>DOWNLOAD POWERPOINT</span></a></div>'
   '<div class="avs-stage" tabindex="0" aria-label="Presentation slides. Use the arrow keys to move, Enter to enlarge.">' + ''.join(frames) +
   '<button type="button" class="avs-zoom" aria-label="Enlarge slide" tabindex="-1">&#10530;</button></div>'
   '<div class="avs-bar"><span class="avs-cnt"><b>01</b> / %d</span><span class="avs-hint">Swipe, use the arrows or tap a slide below · tap the slide to enlarge</span>' % N +

@@ -1,0 +1,15 @@
+{
+ "el": "avslidesh",
+ "edits": [
+  {
+   "old": "<div class=\"avp-eb\">THE PRESENTATION · 14 SLIDES</div><h2 class=\"avp-h2\">The presentation – slide by slide</h2>",
+   "new": "<div class=\"avp-eb\">PRESENTATION BY KRIS BIEGAJ FAusIMM</div><h2 class=\"avp-h2\">Why Mine Floor Material Recovery Matters</h2>",
+   "n": 1
+  },
+  {
+   "old": "DOWNLOAD POWERPOINT<small>.pptx · 9.9 MB · Au &amp; Ni prices 13 08 2026 · includes the Excel calculations</small></span>",
+   "new": "DOWNLOAD POWERPOINT</span>",
+   "n": 1
+  }
+ ]
+}
