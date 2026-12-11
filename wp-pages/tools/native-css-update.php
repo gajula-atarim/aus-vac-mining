@@ -5,7 +5,7 @@
  * block changes; no page content or script is touched. Files sha1-checked;
  * backup first.
  */
-$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/__COMMIT__/wp-pages/';
+$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/e3a553778436f25d6928f24bf2b9b0930a38055d/wp-pages/';
 $want = array(
 	'company-native/company-native.css'           => 'b15e6d04709e1999656c1b2b364767226ead3866',
 	'services-native/services-native.css'         => '3976804ab1b420552855047e2d845b6f86dd04e1',
