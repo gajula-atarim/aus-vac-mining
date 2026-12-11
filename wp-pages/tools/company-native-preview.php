@@ -6,7 +6,7 @@
  * and updates ausvac-pages.js (plain "#cv-ru" links open the CV pop-ups).
  * The live Company page (75) is NOT touched. Files sha1-checked; backups first.
  */
-$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/__COMMIT__/wp-pages/';
+$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/267fb86314c27bbac55e226ae1b8b192a093a101/wp-pages/';
 $want = array(
 	'company-native/data.json'          => 'f820efd0f3f8e024a4cdc296dcc774a763c2425d',
 	'company-native/company-native.css' => 'f500204f7fdc89e29156484d50b837692dc96b71',
