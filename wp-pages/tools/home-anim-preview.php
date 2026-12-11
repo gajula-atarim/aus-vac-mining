@@ -8,7 +8,7 @@
  * so it behaves as before). Live pages and templates are NOT touched.
  * Files sha1-checked against the repo and the live versions; backup first.
  */
-$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/__COMMIT__/wp-pages/';
+$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/c4ea5f245c7511766503a18867f57f8af03129d3/wp-pages/';
 $want = array(
 	'home-native/data.json'                                         => 'eff575e1733d84c89f5919999ce51492d0932203',
 	'header-footer-native/preview.json'                             => '83dd4ecbdfbba118ee4024f2adb98989a9c4b141',
