@@ -8,7 +8,7 @@
  * end of site-fixes.css change; the live Company (75) and Services (76) pages
  * are NOT touched. Files sha1-checked; backup first.
  */
-$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/__COMMIT__/wp-pages/';
+$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/b61f6038d643d29250aa2565ef29768bc5f39507/wp-pages/';
 $want = array(
 	'company-native/data.json'            => '12afb8cd874f1dc34a3c397723c9806afba3c3eb',
 	'services-native/data.json'           => '2d8853789552319e606c371ac61e20c3eeb98332',
