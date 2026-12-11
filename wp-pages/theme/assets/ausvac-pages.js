@@ -159,6 +159,26 @@
 
   /* ---- Publications: topic filter ---- */
   function filter() {
+    /* Native Elementor page: chips are links to "#topic-<key>" (class pb-chip),
+       rows carry the class pb-row--<key>. */
+    var nchips = [].slice.call(root.querySelectorAll('a.pb-chip[href^="#topic-"]'));
+    if (nchips.length) {
+      var nrows = [].slice.call(root.querySelectorAll('.pb-row'));
+      var nset = function (k) {
+        nchips.forEach(function (c) {
+          var on = c.getAttribute('href') === '#topic-' + k;
+          c.classList.toggle('is-on', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        nrows.forEach(function (r) { r.classList.toggle('is-hidden', k !== 'all' && !r.classList.contains('pb-row--' + k)); });
+      };
+      nchips.forEach(function (c) {
+        c.setAttribute('role', 'button');
+        c.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); nset(c.getAttribute('href').slice(7)); });
+      });
+      nset('all');
+      return;
+    }
     var chips = root.querySelector('[data-av="chips"]'), list = root.querySelector('[data-av="publist"]');
     if (!chips || !list) { return; }
     var bs = [].slice.call(chips.children);
