@@ -8,7 +8,7 @@
  * Services section is still identical to the repo copy the build was made from.
  * Files sha1-checked; backup first.
  */
-$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/__COMMIT__/wp-pages/';
+$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/a46dc3a631042504af10f6bbf28636a50607e6bc/wp-pages/';
 $want = array(
 	'services-native/data.json'           => 'd424124d847387ef17dfdeb4a95d172c013a3f1a',
 	'services-native/services-native.css' => '521dadd3509f279fb11250380fc15506bc474f13',
