@@ -32,5 +32,3 @@ body .e-con.hn-fcontact{ display:flex !important; flex-direction:row !important;
 @media (max-width:380px){
   .hn-phone .elementor-heading-title a::before{ width:40px; height:40px; }
 }
-/* preview page only: hide the site header/footer so the native copies show */
-body:has(.hn-hf-preview) #masthead, body:has(.hn-hf-preview) #colophon, body:has(.hn-hf-preview) footer.ehf-footer{ display:none !important; }
