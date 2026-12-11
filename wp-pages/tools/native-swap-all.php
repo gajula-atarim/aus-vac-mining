@@ -8,7 +8,7 @@
  * the old build. Old data is backed up; preview pages are then moved to the
  * Trash (recoverable).
  */
-$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/__COMMIT__/wp-pages/';
+$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/44781aa75fac60bb95387627567c41319636ec48/wp-pages/';
 $want = array(
 	'company-native/data.json'               => '12afb8cd874f1dc34a3c397723c9806afba3c3eb',
 	'services-native/data.json'              => '2d8853789552319e606c371ac61e20c3eeb98332',
