@@ -5,7 +5,8 @@
 # panel, timeline and card row – sv-explorer.html, unchanged) and the three
 # document pop-up texts (sv-templates.html, unchanged). Layout and look come
 # from services-native.css (scoped to .av-native.av-page--services).
-# Animation hooks: av-reveal, av-parallax (see ausvac-pages.js). Writes data.json.
+# Animations: av-reveal / av-reveal-img markers become Elementor Entrance
+# Animations (tools/elementor_anim.py); av-parallax stays in ausvac-pages.js. Writes data.json.
 import json, os, hashlib
 HERE = os.path.dirname(os.path.abspath(__file__))
 UP = 'https://ausvac-mining.wsdfy.com/wp-content/uploads/'
@@ -267,6 +268,9 @@ root = {'id': uid('r'), 'elType': 'container', 'isInner': False,
                      'padding': {'unit': 'px', 'top': '0', 'right': '0', 'bottom': '0', 'left': '0', 'isLinked': True},
                      'flex_gap': {'column': '0', 'row': '0', 'unit': 'px', 'isLinked': True}},
         'elements': [hero, why, recovery, projects, benefits, machine, consulting, documents]}
+import sys; sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
+import elementor_anim
+print('entrance animations:', elementor_anim.convert({'elements': [root]}))
 json.dump([root], open(os.path.join(HERE, 'data.json'), 'w', encoding='utf8'), ensure_ascii=False)
 def count(e, c):
     if e['elType'] == 'widget': c[e['widgetType']] = c.get(e['widgetType'], 0) + 1

@@ -944,6 +944,18 @@ template[data-av-doc]{ display: none !important; }
   .av-page--company .co-tl-p .elementor-heading-title{ font-size:9px; letter-spacing:.08em; }
 }
 @media (max-width:479px){ .av-page--company .co-quals{ grid-template-columns:1fr; } }
+
+/* Native pages (all): Elementor Entrance Animations tuned to the design's
+   motion. "Fade In Up" rises 32px (Elementor's default is the element's full
+   height) and "Zoom In" on photos settles from 108% with a soft blur. The
+   setting stays editable per element in Advanced > Motion Effects. */
+@keyframes avNativeFadeInUp{ from{ opacity:0; transform:translate3d(0,32px,0); } to{ opacity:1; transform:none; } }
+@keyframes avNativeZoomIn{ from{ opacity:0; transform:scale(1.08); filter:blur(6px); } to{ opacity:1; transform:none; filter:none; } }
+.av-native .animated.fadeInUp{ animation-name:avNativeFadeInUp; animation-timing-function:cubic-bezier(.2,.7,.2,1); }
+.av-native .animated.zoomIn{ animation-name:avNativeZoomIn; animation-timing-function:cubic-bezier(.2,.7,.2,1); }
+.av-native .animated.animated-fast.fadeInUp{ animation-duration:.75s; }
+.av-native .animated.animated-fast.zoomIn{ animation-duration:1.1s; }
+@media (prefers-reduced-motion: reduce){ .av-native .animated{ animation:none !important; } .av-native .elementor-invisible{ visibility:visible !important; } }
 /* ===== Services page – native Elementor build (Dec 2026) =====
    Every text, link and photo lives in an Elementor widget; this file only lays
    them out to match the original design. Scoped to .av-page--services.av-native

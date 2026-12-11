@@ -171,6 +171,9 @@ root = {'id': uid('r'), 'elType': 'container', 'isInner': False,
                      'padding': {'unit': 'px', 'top': '0', 'right': '0', 'bottom': '0', 'left': '0', 'isLinked': True},
                      'flex_gap': {'column': '0', 'row': '0', 'unit': 'px', 'isLinked': True}},
         'elements': [hero, profile, career, world, cv]}
+import sys; sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
+import elementor_anim
+print('entrance animations:', elementor_anim.convert({'elements': [root]}))
 json.dump([root], open(os.path.join(HERE, 'data.json'), 'w', encoding='utf8'), ensure_ascii=False)
 def count(e, c):
     if e['elType'] == 'widget': c[e['widgetType']] = c.get(e['widgetType'], 0) + 1
