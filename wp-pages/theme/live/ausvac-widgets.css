@@ -1,0 +1,90 @@
+/* Loads last. Neutralises Elementor widget chrome so the design's own rhythm wins. */
+
+/* Widget spacing is owned by container gaps, not Elementor margins. */
+[id^="av-"] .elementor-widget:not(:last-child){ margin-bottom: 0; }
+[id^="av-"] .elementor-widget-container{ margin: 0; }
+[id^="av-"] .elementor-widget-text-editor p{ margin: 0; }
+[id^="av-"] .elementor-widget-text-editor p + p{ margin-top: 1em; }
+[id^="av-"] .elementor-heading-title{ margin: 0; }
+[id^="av-"] .elementor-widget-image figure,
+[id^="av-"] .elementor-widget-image img{ display: block; margin: 0; }
+
+/* The hero's inner wrapper must not become the containing block, or the
+   social rail resolves its 50% against 1100 instead of the viewport. */
+#av-hero > .e-con-inner{ position: static; }
+
+/* ---------- social rail ---------- */
+#av-social{ width: auto !important; }
+#av-social .elementor-widget-html{ width: auto; }
+#av-social .av-follow{
+  writing-mode: vertical-rl; transform: rotate(180deg); display: block;
+  font-size: 10px; letter-spacing: .3em; color: rgba(255,255,255,.7); margin-bottom: 6px;
+}
+#av-social .elementor-social-icons-wrapper{ display: grid; gap: 14px; justify-items: center; }
+#av-social .elementor-grid-item{ margin: 0 !important; }
+#av-social .elementor-social-icon{
+  width: 32px; height: 32px; padding: 0;
+  background-color: transparent;
+  border: 1.5px solid rgba(255,255,255,.8);
+  border-radius: 50%;
+  display: grid; place-items: center;
+  transition: background-color .2s ease, border-color .2s ease, color .2s ease;
+}
+#av-social .elementor-social-icon i{ color: #FFFFFF; font-size: 12px; transition: color .2s ease; }
+#av-social .elementor-social-icon:hover{ background-color: var(--av-gold); border-color: var(--av-gold); }
+#av-social .elementor-social-icon:hover i{ color: var(--av-ink); }
+
+/* ---------- bracket buttons ---------- */
+.elementor .av-btn .elementor-button{
+  padding: 14px 22px !important;
+  font-size: 11px !important;
+  font-weight: 600;
+  letter-spacing: .2em;
+  line-height: 1;
+  border-radius: 0 !important;
+  background-color: transparent !important;
+  border-left: 2px solid var(--av-btn-c) !important;
+  border-right: 2px solid var(--av-btn-c) !important;
+  border-top: 0; border-bottom: 0;
+  background-image:
+    linear-gradient(var(--av-btn-c), var(--av-btn-c)),
+    linear-gradient(var(--av-btn-c), var(--av-btn-c)),
+    linear-gradient(var(--av-btn-c), var(--av-btn-c)),
+    linear-gradient(var(--av-btn-c), var(--av-btn-c));
+  background-size: 12px 2px;
+  background-repeat: no-repeat;
+  background-position: left top, left bottom, right top, right bottom;
+}
+.elementor .av-btn{ width: auto; }
+.elementor .av-btn .elementor-button-wrapper{ display: inline-block; }
+.elementor .av-btn--light .elementor-button{ color: #FFFFFF !important; }
+.elementor .av-btn--light .elementor-button:hover{ color: var(--av-gold) !important; }
+.elementor .av-btn--gold .elementor-button{ color: var(--av-green) !important; }
+.elementor .av-btn--gold .elementor-button:hover{ color: var(--av-ink) !important; }
+
+/* ---------- dark pill CTA ---------- */
+.elementor .av-pill .elementor-button{
+  display: inline-flex; align-items: center; gap: 14px;
+  background-color: var(--av-ink) !important; color: #FFFFFF !important;
+  border-radius: 0 !important; padding: 10px 10px 10px 24px !important;
+  font-size: 12px !important; font-weight: 600; letter-spacing: .18em;
+}
+.elementor .av-pill .elementor-button:hover{ background-color: var(--av-green) !important; }
+.elementor .av-pill .elementor-button-content-wrapper{ display: flex; align-items: center; gap: 14px; }
+.elementor .av-pill .elementor-button-icon{
+  width: 38px; height: 38px; border-radius: 50%;
+  background: var(--av-gold); color: var(--av-ink);
+  display: grid; place-items: center; font-size: 14px; letter-spacing: 0; flex: 0 0 38px;
+}
+
+/* ---------- apps CTA bar ---------- */
+#av-apps-cta .elementor-widget-html{ width: auto; }
+#av-apps-cta strong{ font-size: 24px; font-weight: 700; line-height: 1.15; color: var(--av-ink); }
+
+/* ---------- contact links ---------- */
+#av-cta-contact #av-cta-phone{ margin-bottom: 6px; }
+
+/* ---------- misc ---------- */
+#av-area-list{ width: 100%; }
+#av-map, #av-loader{ width: 100%; }
+.elementor-widget-html{ width: 100%; }

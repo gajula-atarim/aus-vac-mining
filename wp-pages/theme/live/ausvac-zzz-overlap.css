@@ -1,0 +1,9 @@
+/* Loads last.
+   In the handoff the About section's torn-edge SVG sits at z-index 1 and the
+   photo mosaic at z-index 3, so the tear passes BEHIND the overlapping photos.
+   Our tear defaults to z-index 4 (it has to cover the hero video), which was
+   slicing a dark band through the bottom two mosaic images. */
+
+#av-about::after{ z-index: 1; }
+#av-mosaic{ z-index: 3; }
+#av-shot-1, #av-shot-2, #av-shot-3, #av-shot-4{ z-index: 3; }

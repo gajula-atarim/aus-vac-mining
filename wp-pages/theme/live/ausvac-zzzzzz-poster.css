@@ -1,0 +1,6 @@
+/* Loads last. Hero paints instantly from the still while the clip loads. */
+#av-hero .elementor-background-video-container{
+  background-image: url('https://ausvac-mining.wsdfy.com/wp-content/uploads/2026/10/AUSVAC-Mining-Excavator-at-Sunset.jpg');
+  background-size: cover;
+  background-position: center;
+}

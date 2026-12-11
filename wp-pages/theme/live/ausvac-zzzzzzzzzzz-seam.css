@@ -1,0 +1,38 @@
+/* Loads last.
+
+   The About -> Services join was breaking.
+
+   The torn edge is a flat INK (#1E2622) shape painted at the bottom of the
+   About section, so whatever sits directly beneath it has to BE ink or the two
+   read as separate bands. Once the gold wash was moved to the top of Services
+   the section started olive right under an ink tear, giving a hard horizontal
+   seam.
+
+   Fix: the first ~90px of Services is forced to solid ink so it continues the
+   tear exactly, then fades out to reveal the gold beneath. Same join behaviour
+   as every other section boundary on the page.
+*/
+
+#av-services{
+  background:
+    /* 1. ink lead-in: continues the torn edge, then dissolves */
+    linear-gradient(180deg,
+      #1E2622 0px,
+      #1E2622 90px,
+      rgba(30,38,34,.65) 170px,
+      rgba(30,38,34,0) 300px),
+    /* 2. gold, now centred below the seam so it still reads */
+    radial-gradient(75% 55% at 80% 34%, rgba(254,195,6,.26), rgba(254,195,6,0) 70%),
+    /* 3. green support wash low-left */
+    radial-gradient(60% 50% at 8% 94%, rgba(43,92,4,.38), rgba(43,92,4,0) 72%),
+    var(--av-ink) !important;
+}
+
+/* The same guard for the Applications section, whose top tear is light on a
+   dark ground — keep its first band matching the tear it continues from. */
+#av-apps{
+  background:
+    radial-gradient(55% 45% at 15% 18%, rgba(43,92,4,.40), rgba(43,92,4,0) 70%),
+    radial-gradient(45% 40% at 90% 85%, rgba(254,195,6,.08), rgba(254,195,6,0) 70%),
+    var(--av-ink) !important;
+}

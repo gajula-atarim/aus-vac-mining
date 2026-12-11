@@ -1,0 +1,27 @@
+/* Loads last. */
+
+/* --------------------------------------------------------------------------
+   1. Footer seam.
+   Elementor leaves 20px of trailing space after the last top-level container,
+   so the CTA's torn edge finished and then a 20px white strip appeared before
+   the dark footer. The tear should run straight into the footer.
+   -------------------------------------------------------------------------- */
+.elementor-36 > .e-con:last-child,
+#av-cta{ margin-bottom: 0 !important; }
+.elementor-36{ padding-bottom: 0 !important; margin-bottom: 0 !important; }
+.footer-width-fixer, footer.ehf-footer{ margin-top: 0 !important; }
+
+/* the CTA tear is ink, the footer is ink — make the join seamless */
+#av-cta{ background: #FFFFFF; }
+#av-footer{ margin-top: 0; }
+
+/* --------------------------------------------------------------------------
+   2. Hero shows the VIDEO only.
+   The sunset still was painting first and then being replaced, which read as
+   two different images. Back to the handoff's behaviour: the hero sits on the
+   ink base colour and the clip fades in over it — no stand-in image.
+   -------------------------------------------------------------------------- */
+#av-hero .elementor-background-video-container{
+  background-image: none !important;
+}
+#av-hero{ background-color: var(--av-ink) !important; }

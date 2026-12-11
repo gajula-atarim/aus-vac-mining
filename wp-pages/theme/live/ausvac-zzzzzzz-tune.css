@@ -1,0 +1,62 @@
+/* Loads last. */
+
+/* --------------------------------------------------------------------------
+   1. OUR STORY timeline chips were rendering as a box inside a box.
+   ausvac-sections.css styles `.av-step-tag` (which lands on the WIDGET) and
+   ausvac-type.css styles the heading title inside it — so the chip was drawn
+   twice, nested. The chip belongs on the title only.
+   -------------------------------------------------------------------------- */
+.elementor-widget-heading.av-step-tag{
+  background: none !important;
+  border: 0 !important;
+  padding: 0 !important;
+  -webkit-backdrop-filter: none !important;
+          backdrop-filter: none !important;
+}
+.elementor-widget-heading.av-step-tag .elementor-heading-title{
+  background: rgba(255,255,255,.16);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,.22);
+  padding: 4px 8px; display: inline-block;
+  font-size: 9px; font-weight: 600; letter-spacing: .1em;
+  white-space: nowrap; color: #FFFFFF; line-height: 1.4;
+}
+
+/* same guard for the other chip-style widgets */
+.elementor-widget-heading.av-tag{ background: none !important; padding: 0 !important; }
+.elementor-widget-heading.av-app-n{ background: none !important; padding: 0 !important; }
+
+/* --------------------------------------------------------------------------
+   2. The loading illustration runs full-bleed, not inside the 1100 column,
+      so the machines have the whole viewport to drive across.
+   -------------------------------------------------------------------------- */
+#av-loader{
+  width: 100vw;
+  max-width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+}
+#av-areas{ overflow: hidden; }
+
+/* --------------------------------------------------------------------------
+   3. Hero scrim: deeper, so the header and headline read against bright footage.
+   -------------------------------------------------------------------------- */
+#av-hero::before{
+  background:
+    linear-gradient(rgba(255,255,255,.14), rgba(255,255,255,.14)) no-repeat max(24px, calc(50% - 600px)) 0 / 1px 100%,
+    linear-gradient(rgba(255,255,255,.14), rgba(255,255,255,.14)) no-repeat calc(100% - max(24px, calc(50% - 600px))) 0 / 1px 100%,
+    linear-gradient(180deg, rgba(20,26,23,.90) 0%, rgba(20,26,23,.62) 14%, rgba(20,26,23,.18) 34%, rgba(20,26,23,0) 50%),
+    linear-gradient(90deg, rgba(20,26,23,.95) 0%, rgba(20,26,23,.90) 30%, rgba(20,26,23,.74) 60%, rgba(20,26,23,.52) 100%);
+}
+
+/* --------------------------------------------------------------------------
+   4. Header legibility.
+   -------------------------------------------------------------------------- */
+#av-nav .menu-item a.hfe-menu-item{
+  font-weight: 600;
+  color: #FFFFFF;
+  text-shadow: 0 1px 12px rgba(0,0,0,.65);
+}
+#av-nav .menu-item:first-child a.hfe-menu-item{ color: var(--av-gold); }
+.av-phone{ font-weight: 600; text-shadow: 0 1px 12px rgba(0,0,0,.65); }
+#av-social .av-follow{ text-shadow: 0 1px 10px rgba(0,0,0,.6); }

@@ -1,0 +1,59 @@
+/* Loads last.
+
+   1. READ THE FULL STORY turned pink on hover.
+      Hello Elementor's reset.css ships:
+        [type="button"]:focus, [type="button"]:hover { background-color: #CC3366 }
+      and the toggle is a bare <button type="button">, so it picked up the
+      theme's default pink. Pinned to brand colours here.
+
+   2. Expanding the story stretched the photo column to match the taller text.
+      The image is capped now and sits to the top; the ink panel fills the rest.
+*/
+
+.elementor .av-story-toggle,
+.elementor .av-story-toggle:link,
+.elementor .av-story-toggle:visited,
+.elementor .av-story-toggle:hover,
+.elementor .av-story-toggle:focus,
+.elementor .av-story-toggle:active{
+  background: none !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  color: var(--av-gold) !important;
+  cursor: pointer;
+}
+.elementor .av-story-toggle:hover{ color: #FFFFFF !important; }
+.elementor .av-story-toggle:focus{ outline: none; }
+.elementor .av-story-toggle:focus-visible{
+  outline: 2px solid var(--av-gold);
+  outline-offset: 4px;
+}
+
+.elementor .av-story-toggle i{
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  border: 1.5px solid var(--av-gold) !important;
+  background: transparent !important;
+  color: var(--av-gold) !important;
+  display: grid; place-items: center;
+  font-size: 14px; font-style: normal; letter-spacing: 0;
+  transition: background-color .2s ease, color .2s ease;
+}
+.elementor .av-story-toggle:hover i{
+  background: var(--av-gold) !important;
+  color: var(--av-ink) !important;
+}
+
+/* ---- expanded story: don't stretch the photo ---- */
+#av-quote-media{
+  align-self: start;
+  height: 100%;
+  min-height: 320px;
+  max-height: 560px;
+}
+
+@media (max-width: 767px){
+  #av-quote-media{ max-height: 360px; }
+}

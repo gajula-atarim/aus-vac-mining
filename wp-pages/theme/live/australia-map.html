@@ -1,0 +1,27 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+<style>html,body{margin:0;height:100%;background:transparent;overflow:hidden}svg{display:block;width:100%;height:100%}</style>
+</head><body>
+<svg id="m"></svg>
+<script>
+const W=600,H=520,svg=d3.select('#m').attr('viewBox',`0 0 ${W} ${H}`);
+const defs=svg.append('defs');
+const f=defs.append('filter').attr('id','sh').attr('x','-20%').attr('y','-20%').attr('width','140%').attr('height','140%');
+f.append('feDropShadow').attr('dx',0).attr('dy',14).attr('stdDeviation',14).attr('flood-color','#1E2622').attr('flood-opacity',.18);
+d3.json('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then(t=>{
+  const au=topojson.feature(t,t.objects.countries).features.find(d=>d.id==='036');
+  const proj=d3.geoMercator().fitExtent([[20,20],[W-20,H-20]],au), path=d3.geoPath(proj);
+  svg.append('path').attr('d',path(au)).attr('fill','#E4E6D2').attr('stroke','#FFFFFF').attr('stroke-width',2).attr('filter','url(#sh)');
+  const sites=[['Kalgoorlie',121.47,-30.75],['Mount Isa',139.49,-20.73],['Cobar',145.84,-31.5],['Olympic Dam',136.88,-30.44],['Pilbara',118.6,-22.3]];
+  const g=svg.selectAll('g.s').data(sites).enter().append('g').attr('transform',d=>`translate(${proj([d[1],d[2]])})`);
+  g.append('circle').attr('r',16).attr('fill','#FEC306').attr('opacity',.25);
+  g.append('circle').attr('r',7).attr('fill','#2B5C04').attr('stroke','#FFFFFF').attr('stroke-width',2);
+  g.raise();
+  g.append('text').text(d=>d[0]).attr('y',-14).attr('text-anchor','middle').attr('font-family','Poppins, sans-serif').attr('font-size',13).attr('font-weight',600).attr('fill','#1E2622');
+});
+</script>
+</body></html>

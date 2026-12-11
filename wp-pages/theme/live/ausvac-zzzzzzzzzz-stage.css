@@ -1,0 +1,22 @@
+/* Loads last.
+   The stage stays full-bleed so the machines can drive the whole viewport,
+   but its HEIGHT is capped instead of following the 1100:618 aspect ratio.
+   At 1440 that was 1440x809 — the artwork was being scaled UP 1.3x and eating
+   a lot of vertical space. Capping the height letterboxes the plates instead,
+   so they render smaller and the section tightens up. */
+
+#av-loader{
+  aspect-ratio: auto;
+  height: clamp(200px, 26vw, 400px);
+}
+#av-loader img{
+  object-fit: contain;
+  object-position: center bottom;
+}
+#av-loader .av-shadow{
+  left: 22%; right: 22%; height: 4%;
+}
+
+@media (max-width: 767px){
+  #av-loader{ height: clamp(150px, 42vw, 240px); }
+}

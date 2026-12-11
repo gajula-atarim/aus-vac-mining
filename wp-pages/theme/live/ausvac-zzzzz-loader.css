@@ -1,0 +1,17 @@
+/* Loads last.
+   Loading-illustration staging: before the loop starts both plates must already
+   be parked OFF-CANVAS, otherwise they sit centred at their natural position
+   and visibly jump the moment the animation begins.
+   The hidden state is gated on .av-anim, which the script only adds when it is
+   actually going to animate — so with reduced motion or no JS the illustration
+   simply renders in place. */
+
+#av-loader.av-anim [data-ex]{ opacity: 0; transform: translateX(-118%); }
+#av-loader.av-anim [data-tr]{ opacity: 0; transform: translateX(88%); }
+
+#av-loader [data-ex],
+#av-loader [data-tr]{ will-change: transform, opacity; }
+
+/* the shadow fades with the machines rather than sitting under an empty stage */
+#av-loader.av-anim .av-shadow{ opacity: 0; transition: opacity .4s ease; }
+#av-loader.av-anim.av-running .av-shadow{ opacity: 1; }

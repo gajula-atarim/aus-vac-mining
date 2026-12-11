@@ -1,0 +1,11 @@
+/* Loads last. Reveal is opt-in via html.av-js, so with JS off/failed every
+   element stays visible instead of being stranded at opacity 0. */
+@media (prefers-reduced-motion: no-preference){
+  .av-reveal, .av-reveal-img{ opacity: 1; }
+  html.av-js .av-reveal:not(.av-in),
+  html.av-js .av-reveal-img:not(.av-in){ opacity: 0; }
+}
+
+/* badge dirt is hidden unless the sweep is actually playing */
+#av-badge .av-badge-dirt{ opacity: 0; }
+#av-badge.av-sweeping .av-badge-dirt{ opacity: 1; }
