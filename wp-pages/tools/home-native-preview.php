@@ -8,10 +8,10 @@
  * live Home page is NOT touched. It reports whether the live Home is still
  * identical to the copy the build was made from. Files sha1-checked; backup first.
  */
-$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/3f0cc9a5775ce121d778bc9a0e3a7041f67683d6/wp-pages/';
+$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/__COMMIT__/wp-pages/';
 $want = array(
 	'home-native/data.json'              => '856620fde0aef4cb41fc76970fe7fb958950434a',
-	'home-native/home-native.css'        => '7b0d4bba0f9a6c7589cc2182e844816f5a744bd8',
+	'home-native/home-native.css'        => '4a610419cd7702aec5e776a95452f5407362576e',
 	'home-native/live-tree.json'         => '2abd9bb221c3962242541740b6fdf9b7c86b4bc2',
 	'theme/assets/ausvac-story-modal.js' => '6a1866dab1d6ee6c0440cec41b7a503317788250',
 );
@@ -33,7 +33,7 @@ if ( 36 !== $src_id ) {
 $dir = get_stylesheet_directory() . '/assets/';
 $jsf = $dir . 'ausvac-story-modal.js';
 $js  = file_get_contents( $jsf );
-if ( 'a5ce5bd77ed24601f3e3ce4c1c93231489de4c03' !== sha1( $js ) ) {
+if ( ! in_array( sha1( $js ), array( 'a5ce5bd77ed24601f3e3ce4c1c93231489de4c03', '6a1866dab1d6ee6c0440cec41b7a503317788250' ), true ) ) {
 	echo 'ABORT: live ausvac-story-modal.js is not the expected version (' . sha1( $js ) . ")\n";
 	return;
 }
