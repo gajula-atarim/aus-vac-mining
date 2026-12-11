@@ -9,7 +9,7 @@
  * whether each live Publications section is still identical to the repo copy
  * the build was made from. Files sha1-checked; backup first.
  */
-$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/__COMMIT__/wp-pages/';
+$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/5382d0930669a42acb746a2393213c4114cc1ae3/wp-pages/';
 $want = array(
 	'publications-native/data.json'               => '87bcc7e07a4ea7b4ed6fd02521f1732e970c9ca6',
 	'publications-native/publications-native.css' => '0716e8b86060daafbef07ae929c8443800b41b48',
