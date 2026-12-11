@@ -8,7 +8,7 @@
  * footer (38) templates are NOT touched; it reports whether they are still the
  * copies the build was made from. Files sha1-checked; backup first.
  */
-$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/__COMMIT__/wp-pages/header-footer-native/';
+$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/a84df1c6be961c617322cfc08dcb898fbd5b00bc/wp-pages/header-footer-native/';
 $want = array(
 	'preview.json'               => '56fd5141ba619ad970024f40eeab6e5a3a112731',
 	'header-footer-native.css'   => 'f9bfc9944a2cb9583004584101d61e303a5a82d3',
