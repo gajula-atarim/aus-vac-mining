@@ -34,7 +34,7 @@ def html(code, cls, title):
             'settings': {'html': code, '_css_classes': cls, '_title': title}, 'elements': []}
 
 # ---------------------------------------------------------------- 1 hero
-hero = con('co-hero', [
+hero = con('co-hero av-parallax', [
     con('co-hero-in', [
         h('COMPANY · CURRICULUM VITAE', 'co-eb co-eb--gold'),
         h('Biography of Krzysztof (Kris) Biegaj', 'co-h1', 'h1'),
@@ -44,18 +44,18 @@ hero = con('co-hero', [
 
 # ---------------------------------------------------------------- 2 profile
 def qual(n, title, sub):
-    return con('co-qual av-co-x1', [h(n, 'co-qual-n'), h(title, 'co-qual-t'), h(sub, 'co-qual-s')])
+    return con('co-qual av-co-x1 av-reveal', [h(n, 'co-qual-n'), h(title, 'co-qual-t'), h(sub, 'co-qual-s')])
 
 profile = con('co-prof', [
     con('co-prof-top', [
-        con('co-photo', [
-            img(UP + '2026/10/kris-biegaj-supersucker.jpg', 'Kris Biegaj with the Ausvac Mobile Supersucker', 'co-photo-img'),
+        con('co-photo av-reveal', [
+            img(UP + '2026/10/kris-biegaj-supersucker.jpg', 'Kris Biegaj with the Ausvac Mobile Supersucker', 'co-photo-img av-reveal-img'),
             con('co-photo-cap', [h('Krzysztof (Kris) Biegaj', 'co-cap-n'), h('DIRECTOR / OWNER', 'co-cap-r')]),
         ]),
         con('co-prof-txt', [
             h('CO-FOUNDER &amp; DIRECTOR', 'co-eb co-eb--green'),
-            h('Mining Engineer with 40 years+ experience', 'co-h2', 'h2'),
-            txt('<p>Krzysztof (Kris) Biegaj, the co-founder and Director/Owner of the Ausvac Mining Pty Ltd is a qualified Mining Engineer (Bachelor Degree with Honours from Wroclaw Technical University, Poland) with 40 years+ experience in: KGHM – Biggest in the World U/G Copper/Silver Mining Corporation (practices when studying at Wroclaw University), Walbrzych Underground Coal Mine in Poland (with &gt;6,000 People U/G - practical training, U/G Shift Boss, A/g Section Superintendent and Mines Rescue Superintendent in Walbrzych Regional Mines Rescue Station with &gt;25,000 People working U/G in the 500 year old coal mining region).</p>', 'co-body'),
+            h('Mining Engineer with 40 years+ experience', 'co-h2 av-reveal', 'h2'),
+            txt('<p>Krzysztof (Kris) Biegaj, the co-founder and Director/Owner of the Ausvac Mining Pty Ltd is a qualified Mining Engineer (Bachelor Degree with Honours from Wroclaw Technical University, Poland) with 40 years+ experience in: KGHM – Biggest in the World U/G Copper/Silver Mining Corporation (practices when studying at Wroclaw University), Walbrzych Underground Coal Mine in Poland (with &gt;6,000 People U/G - practical training, U/G Shift Boss, A/g Section Superintendent and Mines Rescue Superintendent in Walbrzych Regional Mines Rescue Station with &gt;25,000 People working U/G in the 500 year old coal mining region).</p>', 'co-body av-reveal'),
         ]),
     ]),
     con('co-quals-wrap', [
@@ -70,14 +70,14 @@ profile = con('co-prof', [
 
 # ---------------------------------------------------------------- 3 career
 def step(year, place, title, body):
-    return con('co-tl-row', [
+    return con('co-tl-row av-reveal', [
         con('co-tl-year', [h(year, 'co-tl-y'), h(place, 'co-tl-p')]),
         con('co-tl-card', [h(title, 'co-tl-t'), txt('<p>' + body + '</p>', 'co-tl-b')]),
     ])
 
 career = con('co-career', [
     con('co-career-in', [
-        con('co-head', [h('CAREER', 'co-eb co-eb--gold'), h('From Poland to Kalgoorlie and beyond', 'co-h2 co-h2--big', 'h2')]),
+        con('co-head', [h('CAREER', 'co-eb co-eb--gold'), h('From Poland to Kalgoorlie and beyond', 'co-h2 co-h2--big av-reveal', 'h2')]),
         con('co-tl', [
             step('Poland', 'KGHM · WALBRZYCH', 'Mining Engineer, Shift Boss &amp; Mines Rescue Superintendent',
                  'KGHM – Biggest in the World U/G Copper/Silver Mining Corporation (practices when studying at Wroclaw University), Walbrzych Underground Coal Mine in Poland (with &gt;6,000 People U/G - practical training, U/G Shift Boss, A/g Section Superintendent and Mines Rescue Superintendent in Walbrzych Regional Mines Rescue Station with &gt;25,000 People working U/G in the 500 year old coal mining region).'),
@@ -93,7 +93,7 @@ career = con('co-career', [
 
 # ---------------------------------------------------------------- 4 worldwide
 def ctry(n, name, sub, region, gold=False):
-    return con('co-ctry av-co-x2', [
+    return con('co-ctry av-co-x2 av-reveal', [
         h(n, 'co-ctry-n'),
         con('co-ctry-t', [h(name, 'co-ctry-name'), h(sub, 'co-ctry-sub')]),
         h(region, 'co-ctry-tag' + (' co-ctry-tag--gold' if gold else '')),
@@ -103,7 +103,7 @@ HL = '<span class="co-hl">%s</span>'
 world = con('co-world', [
     con('co-world-in', [
         con('co-world-top', [
-            con('co-seven', [
+            con('co-seven av-reveal', [
                 h('WORLDWIDE', 'co-eb co-eb--gold co-eb--plain'),
                 con('co-seven-n', [h('7', 'co-seven-big'), h('COUNTRIES<br>4 CONTINENTS', 'co-seven-l')]),
                 h('Underground &amp; open pit operations on four continents', 'co-seven-h', 'h2'),
@@ -118,7 +118,7 @@ world = con('co-world', [
                 ctry('07', 'Ghana', 'Gold &amp; metalliferous mines', 'AFRICA'),
             ]),
         ]),
-        con('co-cert', [
+        con('co-cert av-reveal', [
             con('co-cert-txt', [
                 con('co-cert-head', [
                     h('CERTIFICATION &amp; MEMBERSHIP', 'co-eb co-eb--green co-eb--plain'),
@@ -135,7 +135,7 @@ world = con('co-world', [
 
 # ---------------------------------------------------------------- 5 CV
 def cvcard(big, tag, title, sub, url):
-    return con('co-cvc av-co-x3', [
+    return con('co-cvc av-co-x3 av-reveal', [
         h(big, 'co-cvc-big'),
         h(tag, 'co-cvc-tag'),
         con('co-cvc-foot', [
@@ -154,7 +154,7 @@ def tpl_html():
 cv = con('co-cv', [
     con('co-cv-in', [
         con('co-cv-head', [
-            con('co-head', [h('CURRICULUM VITAE', 'co-eb co-eb--gold'), h('Ausvac Mining pty ltd', 'co-h2 co-h2--big', 'h2')]),
+            con('co-head', [h('CURRICULUM VITAE', 'co-eb co-eb--gold'), h('Ausvac Mining pty ltd', 'co-h2 co-h2--big av-reveal', 'h2')]),
             txt('<p>Krzysztof (Kris) Biegaj · Director/Owner of Ausvac Mining P/L</p>', 'co-cv-sub'),
         ]),
         con('co-cv-cards', [

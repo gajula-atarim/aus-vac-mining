@@ -9,6 +9,27 @@
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var EASE = 'cubic-bezier(.2,.7,.2,1)';
 
+  /* Native Elementor pages: the animation hooks are CSS classes set in the
+     editor (Advanced > CSS Classes), turned into the design's attributes here.
+     av-reveal = fade up on scroll, av-reveal-img = photo zoom-in,
+     av-parallax = the section's background photo drifts on scroll. */
+  [].forEach.call(root.querySelectorAll('.av-reveal'), function (e) { e.setAttribute('data-reveal', ''); });
+  [].forEach.call(root.querySelectorAll('.av-reveal-img'), function (e) { e.setAttribute('data-reveal-img', ''); });
+  function nativeParallax(tries) {
+    var px = root.querySelector('.av-parallax');
+    if (!px || root.querySelector('[data-av="herowrap"]')) { return; }
+    var bgi = getComputedStyle(px).backgroundImage;
+    if (!bgi || bgi === 'none') { if (tries < 20) { setTimeout(function () { nativeParallax(tries + 1); }, 100); } return; }
+    var l = document.createElement('div');
+    l.setAttribute('data-av', 'herowrap');
+    l.setAttribute('aria-hidden', 'true');
+    l.style.cssText = 'position:absolute;inset:-6% 0 0;z-index:-1;pointer-events:none;will-change:transform;background:' + bgi + ' center center/cover no-repeat;';
+    px.style.isolation = 'isolate';
+    px.insertBefore(l, px.firstChild);
+    px.style.backgroundImage = 'none';
+    parallax();
+  }
+
   /* ---- scroll reveals (everything outside the hero) ---- */
   function reveal() {
     if (reduce || !('IntersectionObserver' in window)) { return; }
@@ -196,7 +217,7 @@
     });
   }
 
-  function init() { reveal(); parallax(); projects(); rail(); filter(); form(); }
+  function init() { reveal(); if (root.querySelector('[data-av="herowrap"]')) { parallax(); } else { nativeParallax(0); } projects(); rail(); filter(); form(); }
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
 })();
 

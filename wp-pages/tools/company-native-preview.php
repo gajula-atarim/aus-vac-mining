@@ -3,14 +3,15 @@
  * Preview stage for the native Company page: creates (or updates) a separate,
  * unlinked page "company-native-preview" with the native Elementor build,
  * appends the scoped CSS (.av-native.av-page--company) to the site-fixes file
- * and updates ausvac-pages.js (plain "#cv-ru" links open the CV pop-ups).
+ * and updates ausvac-pages.js (plain "#cv-ru" links open the CV pop-ups;
+ * av-reveal / av-reveal-img / av-parallax classes drive the animations).
  * The live Company page (75) is NOT touched. Files sha1-checked; backups first.
  */
-$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/267fb86314c27bbac55e226ae1b8b192a093a101/wp-pages/';
+$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/__COMMIT__/wp-pages/';
 $want = array(
-	'company-native/data.json'          => 'f820efd0f3f8e024a4cdc296dcc774a763c2425d',
+	'company-native/data.json'          => 'd42d421055e9de46d81ab75e0d00464d637d3316',
 	'company-native/company-native.css' => 'f500204f7fdc89e29156484d50b837692dc96b71',
-	'theme/assets/ausvac-pages.js'      => '374f2766b160c30fa27c2b79bb521c1204e0b488',
+	'theme/assets/ausvac-pages.js'      => '876d9800ee79156337a75973f96082f2f9b99d89',
 );
 $got = array();
 foreach ( $want as $f => $sh ) {
