@@ -152,6 +152,28 @@ em = re.search(r'id="av-cta-email" href="([^"]+)">(.*?)</a>', C)
 replace('avctap', con('hn-cta-lines', [h(ph.group(2), 'hn-cta-phone', url=ph.group(1)),
                                     h(em.group(2), 'hn-cta-email', url=em.group(1))]))
 
+# ---------------------------------------------------------------- entrance animations
+# Home used ausvac-home.js for its scroll-in motion: .av-reveal / .av-reveal-img
+# markers, plus the cards it tagged itself by id (av-step-1, av-app-2, ...).
+# All of them become Elementor Entrance Animations (editable per element);
+# hn-anim on each section scopes the motion tuning in home-native.css.
+import sys
+sys.path.insert(0, os.path.join(HERE, '..', 'tools')); import elementor_anim
+CARD = re.compile(r'^av-(step|app|fact|stat|shot|service)-\d+$')
+def tag(els):
+    for e in els:
+        st = e.get('settings', {})
+        if e['elType'] == 'container' and CARD.match(st.get('_element_id', '')):
+            toks = (st.get('css_classes') or '').split()
+            allt = toks + (st.get('_css_classes') or '').split()
+            if 'av-reveal' not in allt and 'av-reveal-img' not in allt:
+                st['css_classes'] = ' '.join(toks + ['av-reveal'])
+        tag(e.get('elements', []))
+tag(tree)
+for sec in tree:
+    sec['settings']['css_classes'] = ' '.join(((sec['settings'].get('css_classes') or '') + ' hn-anim').split())
+print('entrance animations:', elementor_anim.convert({'elements': tree}))
+
 # ---------------------------------------------------------------- report + write
 cnt = {}
 def count(els):

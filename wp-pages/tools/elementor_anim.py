@@ -11,12 +11,15 @@
 MARKERS = {'av-reveal': 'fadeInUp', 'av-reveal-img': 'zoomIn'}
 
 
-def _cls_key(el):
-    return 'css_classes' if el['elType'] == 'container' else '_css_classes'
+def _keys(el):
+    # containers may carry classes in css_classes (Advanced tab) and/or the
+    # generic _css_classes (as on the live Home); widgets use _css_classes
+    return ('css_classes', '_css_classes') if el['elType'] == 'container' else ('_css_classes',)
 
 
 def _marker(el):
-    toks = (el.get('settings', {}).get(_cls_key(el)) or '').split()
+    s = el.get('settings', {})
+    toks = ' '.join(s.get(k) or '' for k in _keys(el)).split()
     for m in ('av-reveal-img', 'av-reveal'):
         if m in toks:
             return m
@@ -25,8 +28,9 @@ def _marker(el):
 
 def _apply(el, anim, delay):
     s = el['settings']
-    k = _cls_key(el)
-    s[k] = ' '.join(t for t in s[k].split() if t not in MARKERS)
+    for k in _keys(el):
+        if k in s:
+            s[k] = ' '.join(t for t in (s[k] or '').split() if t not in MARKERS)
     if el['elType'] == 'container':
         s['animation'] = anim
         s['animation_duration'] = 'fast'

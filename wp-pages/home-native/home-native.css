@@ -120,3 +120,13 @@ body .elementor-widget.hn-cta-phone{ margin-bottom:6px !important; }
   .hn-pres-in{ width:calc(100% - 40px) !important; }
   .hn-areas{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 20px !important; }
 }
+
+/* ---- entrance animations: Elementor's Fade In Up / Zoom In tuned to the
+   Home design's motion (rise 32px; photos settle from 108% with a soft blur) ---- */
+@keyframes avNativeFadeInUp{ from{ opacity:0; transform:translate3d(0,32px,0); } to{ opacity:1; transform:none; } }
+@keyframes avNativeZoomIn{ from{ opacity:0; transform:scale(1.08); filter:blur(6px); } to{ opacity:1; transform:none; filter:none; } }
+.hn-anim .animated.fadeInUp{ animation-name:avNativeFadeInUp; animation-timing-function:cubic-bezier(.2,.7,.2,1); }
+.hn-anim .animated.zoomIn{ animation-name:avNativeZoomIn; animation-timing-function:cubic-bezier(.2,.7,.2,1); }
+.hn-anim .animated.animated-fast.fadeInUp{ animation-duration:.75s; }
+.hn-anim .animated.animated-fast.zoomIn{ animation-duration:1.1s; }
+@media (prefers-reduced-motion: reduce){ .hn-anim .animated{ animation:none !important; } .hn-anim .elementor-invisible{ visibility:visible !important; } }
