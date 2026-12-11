@@ -133,6 +133,9 @@
 @media (max-width:767px){
   .av-page--company .co-hero::before{ background:linear-gradient(90deg,rgba(20,26,23,.9) 0%,rgba(20,26,23,.62) 55%,rgba(20,26,23,.35) 100%); }
   .av-page--company .co-hero-in{ padding:182px 20px 130px !important; }
+  /* section tops on phones: 60px, 84px under a torn edge (as the site-wide phone rule does for the old markup) */
+  .av-page--company .co-prof-top, .av-page--company .co-world-in{ padding-top:60px !important; }
+  .av-page--company .co-career-in, .av-page--company .co-cv-in{ padding-top:84px !important; }
   .av-page--company .co-tl{ --yc:96px; --gc:28px; }
   .av-page--company .co-tl-year{ padding:21px 6px 0 0 !important; }
   .av-page--company .co-tl-y .elementor-heading-title{ font-size:13px; white-space:nowrap; }
