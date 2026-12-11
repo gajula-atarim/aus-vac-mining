@@ -1249,7 +1249,7 @@ template[data-av-doc]{ display: none !important; }
 .av-page--publications .pb-hero-in > .pb-stats{ justify-self:start; width:auto !important; display:flex !important; flex-direction:row !important; flex-wrap:wrap; gap:1px !important; background:rgba(255,255,255,.16); }
 .av-page--publications .pb-stat{ width:auto !important; display:grid !important; gap:2px !important; padding:16px 22px !important; background:rgba(20,26,23,.7); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); }
 .av-page--publications .pb-stat-v .elementor-heading-title{ font-size:30px; font-weight:800; line-height:1; color:var(--pb-gold); }
-.av-page--publications .pb-stat-l .elementor-heading-title{ font-size:10px; font-weight:600; letter-spacing:.16em; line-height:1.5; color:#fff; }
+.av-page--publications .pb-stat-l .elementor-heading-title{ font-size:10px; font-weight:600; letter-spacing:.16em; line-height:26px; color:#fff; }
 
 /* bracket buttons (the site's inner-page button: white on dark, gold on hover) */
 .av-page--publications .pb-btn{ justify-self:start; width:auto !important; max-width:100% !important; }
@@ -1315,7 +1315,7 @@ template[data-av-doc]{ display: none !important; }
 .av-page--publications .pb-row-conf .elementor-heading-title{ font-size:14px; font-weight:400; line-height:1.65; color:var(--pb-body); }
 .av-page--publications .pb-row-co .elementor-heading-title{ font-size:13px; font-weight:500; line-height:1.55; color:var(--pb-green); }
 
-.av-page--publications .pb-row-fig{ margin-top:6px; max-width:420px; width:100% !important; }
+.av-page--publications .pb-row-fig{ margin-top:6px; max-width:420px !important; width:100% !important; }
 .av-page--publications .pb-row-fig figure{ margin:0; display:grid; gap:8px; }
 .av-page--publications .pb-row-fig img{ display:block; width:100%; height:auto; max-width:100%; border:1px solid #D6D9D2; }
 .av-page--publications .pb-row-fig figcaption{ margin:0; font-size:12px; line-height:1.5; color:#6B7268; text-align:left; }
