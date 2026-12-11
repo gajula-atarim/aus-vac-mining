@@ -7,7 +7,7 @@
  * av-reveal / av-reveal-img / av-parallax classes drive the animations).
  * The live Company page (75) is NOT touched. Files sha1-checked; backups first.
  */
-$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/__COMMIT__/wp-pages/';
+$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/0ba3852ae0d8f91edf72a83207a04a1cf97cd793/wp-pages/';
 $want = array(
 	'company-native/data.json'          => 'd42d421055e9de46d81ab75e0d00464d637d3316',
 	'company-native/company-native.css' => 'f500204f7fdc89e29156484d50b837692dc96b71',
