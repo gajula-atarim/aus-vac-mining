@@ -206,7 +206,16 @@
    link's href and drop the attribute once the client's PDF is uploaded. */
 (function () {
   'use strict';
-  var links = document.querySelectorAll('[data-av-doc-open]');
+  var links = [].slice.call(document.querySelectorAll('[data-av-doc-open]'));
+  /* Native Elementor links can't carry the attribute: a plain href="#KEY"
+     link also opens the pop-up when a matching template exists. */
+  [].forEach.call(document.querySelectorAll('a[href^="#"]:not([data-av-doc-open])'), function (a) {
+    var k = a.getAttribute('href').slice(1);
+    if (/^[\w-]+$/.test(k) && document.querySelector('template[data-av-doc="' + k + '"]')) {
+      a.setAttribute('data-av-doc-open', k);
+      links.push(a);
+    }
+  });
   if (!links.length) { return; }
   var dlg, box, last;
 
