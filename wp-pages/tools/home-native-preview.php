@@ -8,7 +8,7 @@
  * live Home page is NOT touched. It reports whether the live Home is still
  * identical to the copy the build was made from. Files sha1-checked; backup first.
  */
-$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/__COMMIT__/wp-pages/';
+$base = 'https://raw.githubusercontent.com/gajula-atarim/aus-vac-mining/3f0cc9a5775ce121d778bc9a0e3a7041f67683d6/wp-pages/';
 $want = array(
 	'home-native/data.json'              => '856620fde0aef4cb41fc76970fe7fb958950434a',
 	'home-native/home-native.css'        => '7b0d4bba0f9a6c7589cc2182e844816f5a744bd8',
