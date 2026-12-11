@@ -24,7 +24,7 @@ body .elementor-widget-text-editor[class*=" hn-"] p{ margin:0; }
 .elementor-widget.hn-h1{ font-size:clamp(32px,3.2vw,48px); line-height:1.08; font-weight:700; letter-spacing:-.01em; max-width:13ch !important; color:#fff; }
 .hn-h1 .elementor-heading-title{ text-wrap:balance; }
 .elementor-widget.hn-lead{ font-size:15px; line-height:1.75; color:rgba(255,255,255,.82); max-width:46ch !important; }
-.hn-btns{ display:flex !important; flex-direction:row !important; flex-wrap:wrap; gap:12px !important; margin-top:4px; }
+.hn-btns{ display:flex !important; flex-direction:row !important; flex-wrap:wrap !important; gap:12px !important; margin-top:4px; }
 .hn-btns > .elementor-widget{ width:auto !important; }
 .hn-b1 .elementor-button, .hn-b2 .elementor-button{ display:inline-block; font-family:Poppins,sans-serif; font-size:11px; font-weight:700; letter-spacing:.18em; line-height:inherit; border-radius:0; box-shadow:none; text-decoration:none !important; text-transform:none; transition:background-color .2s,border-color .2s,color .2s; }
 .hn-b1 .elementor-button{ background:#FEC306; color:#1E2622 !important; padding:16px 22px; border:0; }
@@ -50,7 +50,7 @@ body .elementor-widget-text-editor[class*=" hn-"] p{ margin:0; }
 .hn-slides, .hn-slides > .elementor-widget-container{ width:100%; display:grid; gap:24px; }
 
 /* ---- quote: chips + "read the full story" ---- */
-.hn-chips{ display:flex !important; flex-direction:row !important; flex-wrap:wrap; gap:8px !important; }
+.hn-chips{ display:flex !important; flex-direction:row !important; flex-wrap:wrap !important; gap:8px !important; }
 .hn-chips > .elementor-widget{ width:auto !important; }
 .elementor-widget.hn-chip{ background:rgba(255,255,255,.1); padding:8px 14px; font-size:12px; color:#fff; }
 .hn-story{ justify-self:start; width:auto !important; }
@@ -69,21 +69,21 @@ body:not(.elementor-editor-active) .hn-story-body{ display:none !important; }
 
 /* ---- applications CTA (the gold container is the link) ---- */
 #av-apps-cta .elementor-widget{ width:auto; }
-.elementor-widget.hn-apps-t{ font-size:24px; font-weight:700; line-height:1.15; color:#1E2622; }
+.elementor-widget.hn-apps-t{ font-size:24px; font-weight:700; line-height:1.3; color:#1E2622; }
 .elementor-widget.hn-apps-r{ font-size:12px; font-weight:600; letter-spacing:.2em; color:#1E2622; }
 .hn-apps-r .elementor-heading-title{ display:flex; align-items:center; gap:12px; }
 .hn-apps-r .elementor-heading-title::after{ content:"\2192"; width:40px; height:40px; border-radius:50%; background:#1E2622; color:#FEC306; display:grid; place-items:center; font-size:16px; letter-spacing:0; }
 
 /* ---- field proof ---- */
-.hn-proof-meta{ display:flex !important; flex-direction:row !important; flex-wrap:wrap; gap:8px 14px !important; }
+.hn-proof-meta{ display:flex !important; flex-direction:row !important; flex-wrap:wrap !important; gap:8px 14px !important; }
 .hn-proof-meta > .elementor-widget, .hn-proof-foot > .elementor-widget{ width:auto !important; }
 .elementor-widget.hn-pm-g, .elementor-widget.hn-pm-w{ font-size:10px; font-weight:700; letter-spacing:.16em; }
 .elementor-widget.hn-pm-g{ color:#FEC306; }
 .elementor-widget.hn-pm-w{ color:rgba(255,255,255,.6); }
-.hn-proof-foot{ display:flex !important; flex-direction:row !important; align-items:center; gap:12px !important; margin-top:6px; padding-top:14px !important; border-top:1px solid rgba(255,255,255,.12); }
+.hn-proof-foot{ display:flex !important; flex-direction:row !important; flex-wrap:nowrap !important; align-items:center; gap:12px !important; margin-top:6px; padding-top:14px !important; border-top:1px solid rgba(255,255,255,.12); }
 .elementor-widget.hn-pf-badge{ background:#FEC306; color:#1E2622; padding:6px 12px; font-size:15px; font-weight:800; white-space:nowrap; flex:0 0 auto; }
 .elementor-widget.hn-pf-cap{ font-size:12px; line-height:1.5; color:rgba(255,255,255,.72); flex:1 1 auto; min-width:0; }
-.hn-stat-row{ display:flex !important; flex-direction:row !important; align-items:baseline; gap:6px !important; white-space:nowrap; }
+.hn-stat-row{ display:flex !important; flex-direction:row !important; flex-wrap:nowrap !important; align-items:baseline; gap:6px !important; white-space:nowrap; }
 .hn-stat-row > .elementor-widget, .hn-fact-row > .elementor-widget{ width:auto !important; }
 .elementor-widget.hn-stat-v{ font-size:clamp(32px,3.4vw,44px); font-weight:800; line-height:1; letter-spacing:-.03em; color:#2B5C04; }
 .elementor-widget.hn-stat-u{ font-size:13px; font-weight:600; color:#1E2622; }
@@ -97,7 +97,7 @@ body:not(.elementor-editor-active) .hn-story-body{ display:none !important; }
   -webkit-mask:url("https://ausvac-mining.wsdfy.com/wp-content/uploads/2026/10/ausvac-av-logo-mono.webp") center/contain no-repeat;
           mask:url("https://ausvac-mining.wsdfy.com/wp-content/uploads/2026/10/ausvac-av-logo-mono.webp") center/contain no-repeat; }
 .hn-logo-mask::before{ content:""; position:absolute; inset:0; background:linear-gradient(135deg,rgba(43,92,4,.55),rgba(43,92,4,0) 60%); pointer-events:none; }
-.hn-fact-row{ display:flex !important; flex-direction:row !important; align-items:baseline; gap:8px !important; }
+.hn-fact-row{ display:flex !important; flex-direction:row !important; flex-wrap:nowrap !important; align-items:baseline; gap:8px !important; }
 .elementor-widget.hn-fact-b{ font-size:clamp(56px,6vw,76px); font-weight:800; line-height:.9; letter-spacing:-.03em; color:#2B5C04; }
 .elementor-widget.hn-fact-u{ font-size:18px; font-weight:600; color:#1E2622; }
 
